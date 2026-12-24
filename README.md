@@ -4,6 +4,8 @@ Plataforma local para convertir archivos de ventas de un comercio de electrónic
 
 El MVP utiliza CSV, Python 3.13.0, PostgreSQL 17.11, Psycopg 3.3.5 y Streamlit 1.64.0. Pytest y Ruff verifican el proyecto; pip-tools genera el bloqueo de dependencias. No requiere Docker.
 
+**Resultado verificable:** el panel presenta ingresos, pedidos, unidades y margen con filtros. La captura y las instrucciones de ejecución permiten explorar el resultado; el repositorio documenta los controles de calidad y las pruebas.
+
 ![Dashboard: Resumen ejecutivo](docs/images/resumen-ejecutivo.jpg)
 
 [Ver las cuatro capturas](docs/portfolio.md#capturas-finales) · [Ejecutar localmente](#instalación) · [Pruebas](#pruebas)
